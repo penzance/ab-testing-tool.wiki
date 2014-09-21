@@ -10,4 +10,4 @@ The A/B Testing Tool complements existing features within Canvas that provide da
 * divides course enrollment into sets of users that are part of a **track** unique to the course
 * applies interventions by displaying different content to each track at **intervention points** throughout the course
 
-For more information, visit https://docs.google.com/a/g.harvard.edu/presentation/d/1Yj5ov_hfg5jryGcwVNKqIRDy12ZYmA6kkSLi24zAZRs
+For more information, take a look at [these slides](https://docs.google.com/a/g.harvard.edu/presentation/d/1Yj5ov_hfg5jryGcwVNKqIRDy12ZYmA6kkSLi24zAZRs)
