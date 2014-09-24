@@ -1,6 +1,7 @@
 The following document was prepared to discuss several potential options for letting administrators of the A/B Testing Tool customize the way in which students were randomized into tracks.  One of the primary design challenges was to both cover the 90% of cases where an administrator would want students sorted into tracks under a simple uniform random distribution and the 10% of cases where an administrator would want to do something much more involved.
 
 Date: 2014-9-23
+
 Author: Benjamin Zagorsky, CTO of Zagaran Software (zags@zagaran.com)
 
 ***
