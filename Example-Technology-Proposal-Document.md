@@ -4,6 +4,8 @@ Date: 2014-9-23
 
 Author: Benjamin Zagorsky, CTO of Zagaran Software (zags@zagaran.com)
 
+Note 2014-9-24: we decided to move forward with options 1 and 2 while leaving the possibility open for 4 if necessary and appropriate.
+
 ***
 
 ## Options for Customizing Randomization of Students
