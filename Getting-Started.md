@@ -13,3 +13,25 @@ The A/B Testing Tool complements existing features within Canvas that provide da
 * applies interventions by displaying different content to each track at **intervention points** throughout the course
 
 For more information, take a look at [these slides](https://docs.google.com/a/g.harvard.edu/presentation/d/1Yj5ov_hfg5jryGcwVNKqIRDy12ZYmA6kkSLi24zAZRs)
+
+## Glossary
+
+### Experiments
+Experiments contain all of the functionality necessary for an A/B test: sorting learners, specifying the content that they can view, and providing data about their use of the tool in the experiment.
+
+* A course can have multiple experiments. This allows a course to sort learners into multiple groups by various methods.
+• Each experiment has at least two tracks and can have multiple intervention points.
+* Starting an experiment finalizes the number of tracks in the experiment and allows learners to be sorted into tracks.
+
+### Tracks
+Tracks are sets of students and their paths in the experiment.
+* Tracks are unique to each experiment.
+* After an experiment has started, learners are sorted into different tracks. They are directed to content specific to their track in the experiment.
+* Learners can only be in one track per experiment.
+* Each experiment has at least two tracks.
+
+### Intervention Points
+Intervention Points are module items with different paths based on tracks
+* Intervention points are unique to each experiment.
+* Learners view content at intervention points based on their track.
+* Intervention points are added as module items to modules in Canvas.
