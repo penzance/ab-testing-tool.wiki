@@ -22,9 +22,10 @@ As an open source tool, anyone is welcome to host a copy of the A/B Testing Tool
 ## Best practices
 Here are some tips and tricks to get the most out of the A/B Testing Tool:
 * The A/B Testing Tool is designed for Canvas courses using modules and adds content as module items.
+* Currently, the A/B Testing Tool only works for users with SIS IDs. If you do not know if your institution uses SIS in Canvas, please contact your local support.
 * Identify and create content ahead of time. The A/B Testing Tool does not create course content--it delivers web pages with that content to your learners.
 * When adding intervention points as module items, please do not add any extra configuration for the external tool. in particular, please do not change the URL or "Load in a new tab" options. However, module items can have different names than their intervention points. This allows students and learners to view a module item name that can be different from the Intervention Point's name.
-* Be transparent with your learners, especially students, and consult with your local IRB if you intent to conduct research using this tool.
+* Be transparent with your learners, especially students, and consult with your local IRB if you intend to conduct generalizable research using this tool.
 
 ## License
 This source code is subject to the terms of the [MIT License] (https://github.com/penzance/ab-testing-tool/blob/master/LICENSE).
