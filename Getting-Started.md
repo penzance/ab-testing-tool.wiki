@@ -27,6 +27,7 @@ Here are some tips and tricks to get the most out of the A/B Testing Tool:
 * When adding intervention points as module items, please do not add any extra configuration for the external tool. in particular, please do not change the URL or "Load in a new tab" options. However, module items can have different names than their intervention points. This allows students and learners to view a module item name that can be different from the Intervention Point's name.
 * Be transparent with your learners, especially students, and consult with your local IRB if you intend to conduct generalizable research using this tool.
 
+
 ## License
 This source code is subject to the terms of the [MIT License] (https://github.com/penzance/ab-testing-tool/blob/master/LICENSE).
 
@@ -51,3 +52,18 @@ Intervention Points are module items with different paths based on tracks
 * Intervention points are unique to each experiment.
 * Learners view content at intervention points based on their track.
 * Intervention points are added as module items to modules in Canvas.
+
+## FAQs
+[How do I start using the tool?](http://www.screencast.com/t/EXYS6BAxjE)
+After the tool has been installed, admins and instructors can visit it in a Canvas course by clicking on the A/B Testing Tool item in the course navigation. If this is the first time you are visiting the tool in this course, you may need to click "Log in" to grant Canvas permission to give the tool the data it needs to function.
+
+### Who has access to this tool?
+Users with instructor enrollments, such as teacher, or any account-level administrative roles are able to access the A/B Tool dashboard.
+
+Users with learner enrollments, such as students, are able to view the intervention point URLs.
+
+### [What is the learner experience of a course using the A/B Tool like?](http://www.screencast.com/t/SF1lI6HL)
+The A/B Tool is designed to seamlessly integrate with Canvas for a uniform learner experience. For learners that have been assigned to tracks, intervention points behave just like other module items in Canvas, with the same benefits and limitations.
+
+### How can learners be sorted into tracks?
+Learners can be sorted randomly or by uploading a spreadsheet. This is configured on an experiment-by-experiment basis.
