@@ -1,7 +1,25 @@
+## Table of Contents
+[[How do I start using the tool?|Help#how-do-i-start-using-the-tool]]
+
+[[Experiments and tracks|Help#experiments-and-tracks]]
+* [[What happens when I create an experiment and tracks?|Help#what-happens-when-i-create-an-experiment-and-tracks]]
+* [[How do I start an experiment?|Help#how-do-i-edit-an-experiment]]
+* [[How do I delete an experiment?|Help#how-do-i-delete-an-experiment]]
+* [[How do I copy an experiment?|Help#how-do-i-copy-an-experiment]]
+* [[How do I know which learners were sorted into each track?|Help#how-do-i-know-which-learners-were-sorted-into-each-track]]
+* [[How do I know when learners visited intervention points?|Help#how-do-i-know-when-learners-visited-intervention-points]]
+
+[[Intervention Points|Help#intervention-points]]
+* [[What happens when I create an experiment?|Help#what-happens-when-i-create-an-intervention-point]]
+* [[How do I edit an intervention point?|Help#how-do-i-edit-an-intervention-point]]
+* [[How do I delete an intervention point?|Help#how-do-i-delete-an-intervention-point]]
+* [[How do I add an intervention point to a module?|Help#how-do-i-add-an-intervention-point-to-a-module]]
+___________________
+
 ## [How do I start using the tool?](http://www.screencast.com/t/EXYS6BAxjE)
 After the tool has been installed, admins and instructors can visit it in a Canvas course by clicking on the A/B Testing Tool item in the course navigation. If this is the first time you are visiting the tool in this course, you may need to click "Log in" to grant Canvas permission to give the tool the data it needs to function.
 
-## Experiments and tracks
+## Experiments and Tracks
 Experiments contain all of the functionality necessary for an A/B test: creating tracks, sorting learners, specifying the content that they can view, and providing data about their use of the tool in the experiment. Tracks and intervention points are specific to experiments.
 
 ### What happens when I create an experiment and tracks?
@@ -31,13 +49,13 @@ To copy an experiment, go to the dashboard and click Copy Experiment.
 ### How do I know which learners were sorted into each track?
 Learners are sorted into tracks on an experiment-by-experiment basis. To download a list of learners in each track for a particular experiment, go to the dashboard and click Download Students. This is available in a .csv format.
 
-### How do I know when do learners visit intervention points? 
+### How do I know when learners visited intervention points? 
 The A/B Tool collects data for each learner for each time that learner visits an intervention point. To download this person-period data set for an experiment, go to the dashboard and click Download Interactions. This is available in a .csv format.
 
 
 ## Intervention Points
 
-### [What happens when I create, edit, or delete an intervention point?](http://www.screencast.com/t/USap3bf7)
+### [What happens when I create an intervention point?](http://www.screencast.com/t/USap3bf7)
 Intervention points must be created within experiments. To create an intervention point, go to the dashboard and click Add Intervention Point for the appropriate experiment. That will take you to a page where you can name the intervention point, manage the intervention point URLs for each track, and make notes. All intervention point URLs must be filled out. Filling out an intervention point URL allows you to preview the page in a new tab to verify the URL.
 
 At an intervention point, each track is sent to its specific intervention point URL. This intervention point URL can open a Canvas page, an external URL displayed in Canvas, or in a new tab. If an intervention point URL opens a Canvas page, learners will be automatically redirected to the Canvas page while still keeping the module navigation. This is best for displaying content that is already in Canvas. If an intervention point URL opens an external URL displayed in Canvas, learners will view the content embedded within Canvas. This is best for content that is outside of Canvas. Certain browsers, such as Chrome and Firefox, will also require that embedded content is secure if your Canvas page is secure (i.e. https) and that embedded content is insecure (i.e. http) if your Canvas page is insecure. If an intervention point URL opens in a new tab, learners will see a button that asks them to open the page in a new tab. This is best for mixed content (i.e. https content embedded in an http page or vice versa) or for cases where content is in a web page that cannot be embedded.
