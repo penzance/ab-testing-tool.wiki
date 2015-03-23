@@ -1,5 +1,8 @@
 The A/B Testing Tool enables teaching staff and researchers to present two or more variations of their course content to learners in a course. Teaching staff may be interested in using the tool to guide learners to different content based on their section or enrollment (i.e. undergraduates vs graduate learners). Researchers may be interested in using the tool to conduct A/B tests (also known as split tests, bucket tests, or multivariate tests) where learners are randomly guided to different versions of the same content (i.e. changing the order by which texts and videos are presented).
 
+## [How do I start using the tool?](http://www.screencast.com/t/EXYS6BAxjE)
+After the tool has been installed, admins and instructors can visit it in a Canvas course by clicking on the A/B Testing Tool item in the course navigation. If this is the first time you are visiting the tool in this course, you may need to click "Log in" to grant Canvas permission to give the tool the data it needs to function.
+
 ## Experiments and tracks
 Experiments contain all of the functionality necessary for an A/B test: creating tracks, sorting learners, specifying the content that they can view, and providing data about their use of the tool in the experiment. Tracks and intervention points are specific to experiments.
 
@@ -52,9 +55,11 @@ Intervention points can be deleted if they are not installed in a module until a
 To delete an intervention point, go to the dashboard and click on the trash icon to the left of the intervention point.
 
 ### [How do I add an intervention point to a module?](http://www.screencast.com/t/1XYJhTbt)
-Intervention points must be installed in a course before they can be accessed by students. Intervention points can be added as regular module items to Canvas modules. To [add an item to a module](http://guides.instructure.com/m/4152/l/40386-how-do-i-link-to-an-un-configured-external-tool-in-modules), open modules, add a module item, select the External Tool item type, and set the A/B Tool as the External Tool. The tool may have been configured with a different name in your course.
+Intervention points must be installed in a course before they can be accessed by students. Intervention points can be added as regular module items to Canvas modules. Module items can have different names than their intervention points. This allows learners to view a module item name that can be different from the intervention point's name.
+
+To [add an item to a module](http://guides.instructure.com/m/4152/l/40386-how-do-i-link-to-an-un-configured-external-tool-in-modules), open modules, add a module item, select the External Tool item type, and set the A/B Tool as the External Tool. The tool may have been configured with a different name in your course.
 
 Click on the A/B Tool, which will take you to a page to Link Resource from External Tool. Select the intervention point from the list of uninstalled intervention points and click Add From List. This will return you to the Add Item in module page, where you can click Add Item to add the intervention point as an item to the module. 
 Please do not add any extra configuration for the external tool. In particular, please do not change the URL or "Load in a new tab" options.
 
-After the intervention point has been added to a module, the module and module item need to be published in order for learners to view the intervention point. Any intervention point URLs that are Canvas pages must be published. In addition, learners can only access intervention points from experiments that have been started. 
+After the intervention point has been added to a module, the module and module item need to be published in order for learners to view the intervention point. Any intervention point URLs that are Canvas pages must also be published. In addition, learners can only access intervention points from experiments that have been started.
