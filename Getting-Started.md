@@ -1,13 +1,13 @@
 # Welcome to the A/B Testing Tool wiki!
 
 ## Table of Contents
-[[Motivation|Getting-Started#motivation]]
-[[About the tool|Getting-Started#about-the-tool]]
-[[FAQs|Getting-Started#faqs]]
-[[Installing the tool in a course|Getting-Started#installing-the-tool-in-a-course]]
-[[Best practices|Getting-Started#best-practices]]
-[[License|Getting-Started#license]]
-[[Glossary|Getting-Started#glossary]]
+* [[Motivation|Getting-Started#motivation]]
+* [[About the tool|Getting-Started#about-the-tool]]
+* [[FAQs|Getting-Started#faqs]]
+* [[Installing the tool in a course|Getting-Started#installing-the-tool-in-a-course]]
+* [[Best practices|Getting-Started#best-practices]]
+* [[License|Getting-Started#license]]
+* [[Glossary|Getting-Started#glossary]]
 
 ## Motivation
 Harvard is a leader in both research and higher education. As Harvard changes academic platforms, there are new opportunities to allow course staff and education researchers access to data about how these platforms are used. Data about learning can inform teaching to improve learning outcomes and other success metrics. This enables a cycle of continuous, iterative improvement.
