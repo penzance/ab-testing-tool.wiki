@@ -16,7 +16,15 @@
 * [[How do I add an intervention point to a module?|Help#how-do-i-add-an-intervention-point-to-a-module]]
 ___________________
 
-## [How do I start using the tool?](http://www.screencast.com/t/EXYS6BAxjE)
+## Screencasts
+* [Student experience](http://www.screencast.com/t/p4TZMabCyh)
+* [Start using the tool](http://www.screencast.com/t/KykOpR1sk)
+* [Creating and editing an experiment](http://www.screencast.com/t/toqL9TYb)
+* [Creating, editing, and deleting intervention points](http://www.screencast.com/t/FlqdgcRyPaZf)
+* [Download data](http://www.screencast.com/t/LdgjvsKDSR)
+
+
+## How do I start using the tool?
 After the tool has been installed, admins and instructors can visit it in a Canvas course by clicking on the A/B Testing Tool item in the course navigation. If this is the first time you are visiting the tool in this course, you may need to click "Log in" to grant Canvas permission to give the tool the data it needs to function.
 
 ## Experiments and Tracks
@@ -30,13 +38,13 @@ In addition, this is also where you can choose to have learners sorted by a spre
 ### How do I edit an experiment?
 To edit an experiment, go to the dashboard and click on the pencil icon to the left of the experiment name. This will take you to a page that looks like the create experiment page. If the experiment has not started yet, you can edit the experiment name, add or edit notes, and edit the structure of the experiment. If the experiment has started, you are no longer be able to edit the structure of the experiment (including the sorting  method and number of tracks), though you can still edit the experiment name, experiment notes, and track names.
 
-### [How do I start an experiment?](http://www.screencast.com/t/Q94FwkYq)
+### How do I start an experiment?
 
 Learners can only access intervention points from experiments that have been started. Experiments can only be started if all intervention point URLs are filled out. Starting an experiment cannot be undone. Once started, the experiment assignment method and number of tracks cannot be changed, although the experiment name and notes can be changed. 
 
 Learners can be sorted randomly or by uploading a spreadsheet. If the learners are being sorted randomly, they will be assigned to tracks when they first visit an intervention point in the experiment. If the learners are being sorted by a spreadsheet upload, the upload will occur as part of the process of starting an experiment.
 
-To start an experiment, click Start Experiment from the dashboard. If the learners are being sorted by a spreadsheet upload, a window will appear with information about how to upload the spreadsheet. It also includes a template file with all of the learners that have not been sorted into a track. You can download this file, select the tracks learners need to be added to, and upload the saved file. 
+To start an experiment, click Start Experiment from the dashboard. If the learners are being sorted by a spreadsheet upload, a window will appear with information about how to upload the spreadsheet. It also includes a template file with all of the learners that have not been sorted into a track. You can download this file, select the tracks learners need to be added to, and upload the saved file. If there is an error with the spreadsheet upload, none of the learners will be assigned to tracks. Use the back button on your keyboard to 
 
 ### How do I delete an experiment?
 To delete an experiment, go to the dashboard and click on the trash icon to the right of the experiment. 
@@ -55,7 +63,7 @@ The A/B Tool collects data for each learner for each time that learner visits an
 
 ## Intervention Points
 
-### [What happens when I create an intervention point?](http://www.screencast.com/t/USap3bf7)
+### What happens when I create an intervention point?
 Intervention points must be created within experiments. To create an intervention point, go to the dashboard and click Add Intervention Point for the appropriate experiment. That will take you to a page where you can name the intervention point, manage the intervention point URLs for each track, and make notes. All intervention point URLs must be filled out. Filling out an intervention point URL allows you to preview the page in a new tab to verify the URL.
 
 At an intervention point, each track is sent to its specific intervention point URL. This intervention point URL can open a Canvas page, an external URL displayed in Canvas, or in a new tab. If an intervention point URL opens a Canvas page, learners will be automatically redirected to the Canvas page while still keeping the module navigation. This is best for displaying content that is already in Canvas. If an intervention point URL opens an external URL displayed in Canvas, learners will view the content embedded within Canvas. This is best for content that is outside of Canvas. Certain browsers, such as Chrome and Firefox, will also require that embedded content is secure if your Canvas page is secure (i.e. https) and that embedded content is insecure (i.e. http) if your Canvas page is insecure. If an intervention point URL opens in a new tab, learners will see a button that asks them to open the page in a new tab. This is best for mixed content (i.e. https content embedded in an http page or vice versa) or for cases where content is in a web page that cannot be embedded.
