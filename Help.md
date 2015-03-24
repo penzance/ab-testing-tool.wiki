@@ -22,10 +22,13 @@ ___________________
 ## Screencasts
 * [Student experience](http://www.screencast.com/t/p4TZMabCyh)
 * [Start using the tool](http://www.screencast.com/t/KykOpR1sk)
-* [Creating and editing an experiment](http://www.screencast.com/t/toqL9TYb)
-* [Creating, editing, and deleting intervention points](http://www.screencast.com/t/FlqdgcRyPaZf)
+* [Create and edit an experiment](http://www.screencast.com/t/toqL9TYb)
+* [Start an experiment that sorts students by spreadsheet upload](http://www.screencast.com/t/UWlDT9nmgCW)
+* [Delete an experiment](http://www.screencast.com/t/8G52S24n4)
+* [Copy an experiment](http://www.screencast.com/t/Tt6UvoNwS)
+* [Create, edit, and delete an intervention point](http://www.screencast.com/t/FlqdgcRyPaZf)
+* [Add an intervention point to a module](http://www.screencast.com/t/3ygM5O5cJ7ns)
 * [Download data](http://www.screencast.com/t/LdgjvsKDSR)
-
 
 ## How do I start using the tool?
 After the tool has been installed, admins and instructors can visit it in a Canvas course by clicking on the A/B Testing Tool item in the course navigation. If this is the first time you are visiting the tool in this course, you may need to click "Log in" to grant Canvas permission to give the tool the data it needs to function.
