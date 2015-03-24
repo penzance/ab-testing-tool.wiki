@@ -1,4 +1,4 @@
-# Welcome to the A/B Testing Tool wiki!
+# Welcome to the A/B Testing wiki!
 
 ## Table of Contents
 * [[Motivation|Getting-Started#motivation]]
