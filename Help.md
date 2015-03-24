@@ -16,6 +16,7 @@
 * [[How do I edit an intervention point?|Help#how-do-i-edit-an-intervention-point]]
 * [[How do I delete an intervention point?|Help#how-do-i-delete-an-intervention-point]]
 * [[How do I add an intervention point to a module?|Help#how-do-i-add-an-intervention-point-to-a-module]]
+
 ___________________
 
 ## Screencasts
