@@ -1,4 +1,6 @@
 ## Table of Contents
+[[Screencasts|Help#screencasts]]
+
 [[How do I start using the tool?|Help#how-do-i-start-using-the-tool]]
 
 [[Experiments and tracks|Help#experiments-and-tracks]]
@@ -78,7 +80,7 @@ Intervention points can be deleted if they are not installed in a module until a
 
 To delete an intervention point, go to the dashboard and click on the trash icon to the left of the intervention point.
 
-### [How do I add an intervention point to a module?](http://www.screencast.com/t/1XYJhTbt)
+### How do I add an intervention point to a module?
 Intervention points must be installed in a course before they can be accessed by students. Intervention points can be added as regular module items to Canvas modules. Module items can have different names than their intervention points. This allows learners to view a module item name that can be different from the intervention point's name.
 
 To [add an item to a module](http://guides.instructure.com/m/4152/l/40386-how-do-i-link-to-an-un-configured-external-tool-in-modules), open modules, add a module item, select the External Tool item type, and set the A/B Tool as the External Tool. The tool may have been configured with a different name in your course.
