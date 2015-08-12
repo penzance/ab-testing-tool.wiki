@@ -26,7 +26,7 @@ For more information, take a look at [these slides](https://docs.google.com/a/g.
 ## FAQs
 
 ### Who has access to this tool?
-Users with instructor enrollments, such as teacher, or any account-level administrative roles are able to access the A/B Tool dashboard.
+Users with instructor enrollments, such as teacher, teaching assistant enrollments, content designer enrollments, or any account-level administrative roles are able to access the A/B Tool dashboard.
 
 Users with learner enrollments, such as students, are able to view the intervention point URLs.
 
