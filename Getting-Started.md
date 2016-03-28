@@ -36,6 +36,9 @@ The A/B Tool is designed to seamlessly integrate with Canvas for a uniform learn
 ### How can learners be sorted into tracks?
 Learners can be sorted randomly or by uploading a spreadsheet. This is configured on an experiment-by-experiment basis.
 
+### What happens after a Canvas course is concluded?
+At Harvard, course conclusion is based on school policies for terms. If a course is concluded, teaching staff will not be able to access the A/B Tool. If you need access restored, please contact your local support staff to unconclude the course.
+
 ## Installing the tool in a course
 If you are interested in using the A/B Testing Tool at Harvard, please contact your local academic support or Harvard's Teaching and Learning Technologies program at tlt_support@harvard.edu.
 
